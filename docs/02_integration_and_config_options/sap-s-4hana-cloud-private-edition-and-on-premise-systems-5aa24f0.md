@@ -90,6 +90,8 @@ For in-depth information on the workflow of implementation in SAP Cloud ALM, see
 
 ## Virtual Systems
 
+In SAP Cloud ALM, a target system is shown as virtual if no transports use case tasks are active in the system. You can use the `/SDF/CALM_CDM_DIAGNOSTIC` job to check if the use case tasks are working correctly. For more information about use case tasks, see [Activating the Use Case Transports](https://help.sap.com/docs/cloud-alm/setup-administration/setting-up-managed-systems?ai=true#activating-the-use-case-transports).
+
 Before you're using virtual systems, make sure to fulfill the following prerequisites:
 
 -   You've implemented SAP Note [3532762](https://me.sap.com/notes/3532762) in all your managed systems.

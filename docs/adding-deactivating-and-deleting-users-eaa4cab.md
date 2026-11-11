@@ -97,6 +97,9 @@ The user has been deactivated due to an administrator action. A deactivated user
 
 You perform all the following tasks in the user list of the *User Management* app. To display the list in the app, choose <span class="SAP-icons-V5"></span> \(Users\).
 
+> ### Tip:  
+> To export user data, go to the *SAP BTP Cockpit* and use the export function in your SAP Cloud ALM subaccount. For more information, see [Export Users](https://help.sap.com/docs/btp/sap-business-technology-platform/export-users?version=Cloud) on the SAP Help Portal.
+
 
 
 <a name="loioeaa4cab46776453caf998cd26484fe18__section_lsq_y3n_4wb"/>

@@ -89,7 +89,9 @@ The following steps establish a bidirectional mTLS connection between each of yo
 
 
 > ### Caution:  
-> To enable the assignment of SAP S/4HANA Cloud Public Edition transports, you have to establish a communication arrangement for your development tenants and test tenants with SAP Cloud ALM. This is important as transports exported from your development system or imported to your test system only show the correct transport status after you’ve established the communication arrangement for **both** your development and test tenant. You can assign ATO transports of DEV tenants that were created up to one year before the first communication with SAP Cloud ALM.
+> To enable the assignment of SAP S/4HANA Cloud Public Edition transports, you have to establish a communication arrangement for your development tenants and test tenants with SAP Cloud ALM. You can assign ATO transports of DEV tenants that were created up to one year before the first communication with SAP Cloud ALM.
+> 
+> Transports exported from your development system or imported to your test system only show the correct transport status after you’ve established the communication arrangement for **both** your development and test tenant.
 > 
 > In case you provision a production tenant later, make sure to establish the communication arrangement before the first import to production. Otherwise, you lose the transport status. There is no option to resynchronize the data.
 
@@ -305,7 +307,7 @@ The following list contains the currently available outbound services:
 
 
 > ### Note:  
-> The collector jobs can only react to future events once they are activated. Past actions before the activation are not collected.
+> The collector jobs can only react to future events once they are activated. Past actions before the activation are not collected. For example, if you import transports with the *Import Collection* app in SAP S/4HANA Cloud Public Edition before you have established a communication arrangement for your development tenants and test tenants with SAP Cloud ALM, no import status is sent to SAP Cloud ALM.
 
 
 

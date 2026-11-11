@@ -108,6 +108,23 @@ Executive View
 </td>
 <td valign="top">
 
+View clean core share and technical debt information
+
+</td>
+<td valign="top">
+
+Yes
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+Executive View
+
+</td>
+<td valign="top">
+
 View normalized data volume efficiency score of all productive systems
 
 </td>

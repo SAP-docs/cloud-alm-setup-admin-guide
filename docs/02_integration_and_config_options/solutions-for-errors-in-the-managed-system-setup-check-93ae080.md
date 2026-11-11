@@ -806,7 +806,7 @@ Certificate missing: `&1`
 </td>
 <td valign="top">
 
-Follow the instructions in [**Setup STRUST**.](https://support.sap.com/en/alm/sap-cloud-alm/operations/expert-portal/setup-managed-services/setup-abap/setup-strust.html)
+Import the required certificate as described in [Setup STRUST.](https://support.sap.com/en/alm/sap-cloud-alm/operations/expert-portal/setup-managed-services/setup-abap/setup-strust.html)
 
 </td>
 </tr>
@@ -818,7 +818,7 @@ Certificate recommended: `&1`
 </td>
 <td valign="top">
 
-Follow the instructions in [**Setup STRUST**.](https://support.sap.com/en/alm/sap-cloud-alm/operations/expert-portal/setup-managed-services/setup-abap/setup-strust.html)
+Import the required certificate as described in [Setup STRUST.](https://support.sap.com/en/alm/sap-cloud-alm/operations/expert-portal/setup-managed-services/setup-abap/setup-strust.html)
 
 </td>
 </tr>

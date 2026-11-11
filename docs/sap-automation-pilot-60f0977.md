@@ -7,6 +7,7 @@ This document provides guidance on connecting SAP Automation Pilot to SAP Cloud 
 Currently, SAP Automation Pilot supports the following monitoring applications:
 
 -   [Configuration & Security Analysis](https://help.sap.com/docs/cloud-alm/applicationhelp/configuration-security-analysis)
+-   [Job & Automation Monitoring](https://help.sap.com/docs/cloud-alm/applicationhelp/job-automation-monitoring?locale=en-US&ai=true)
 
 
 
@@ -31,6 +32,7 @@ To activate the data collection, activate the monitoring in the respective SAP C
 For details, check the documentation for the supported use cases:
 
 -   [Activate the data collection for Configuration & Security Analysis](https://support.sap.com/en/alm/sap-cloud-alm/operations/expert-portal/configuration-security-analysis/csa-setup.html)
+-   [Activate the data collection for Job and Automation Monitoring](https://help.sap.com/docs/cloud-alm/applicationhelp/configuring-job-monitoring)
 
 -   **[Configure SAP Automation Pilot for Operation Automation](configure-sap-automation-pilot-for-operation-automation-1441c68.md "")**  
 

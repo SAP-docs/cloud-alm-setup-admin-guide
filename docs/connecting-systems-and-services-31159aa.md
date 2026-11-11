@@ -157,6 +157,9 @@ This page explains how to connect SAP Credential Store to SAP Cloud ALM to enabl
                                 environment to SAP Cloud ALM to enable
 		monitoring.")**  
 This page explains how to connect SAP Custom Domain service, Cloud Foundry environment to SAP Cloud ALM to enable monitoring.
+-   **[SAP Customer Data Platform](sap-customer-data-platform-752cac8.md "This page explains how to connect SAP Customer Data Platform to SAP Cloud ALM to enable
+		monitoring.")**  
+This page explains how to connect SAP Customer Data Platform to SAP Cloud ALM to enable monitoring.
 -   **[Data ingestion for industry cloud solutions](data-ingestion-for-industry-cloud-solutions-4cbaec6.md "This page explains how to connect Data ingestion for industry cloud solutions to SAP Cloud ALM to enable
 		monitoring.")**  
 This page explains how to connect Data ingestion for industry cloud solutions to SAP Cloud ALM to enable monitoring.
@@ -404,11 +407,13 @@ This page explains how to connect SAP Variant Configuration and Pricing to SAP C
 -   **[SAP Watch List Screening](sap-watch-list-screening-2bd6cf6.md "This page explains how to connect SAP Watch List Screening to SAP Cloud ALM to enable
 		monitoring.")**  
 This page explains how to connect SAP Watch List Screening to SAP Cloud ALM to enable monitoring.
+-   **[SAP Web Dispatcher](sap-web-dispatcher-4d7dff5.md "This page explains how to connect a standalone SAP Web Dispatcher through a Host Agent
+		to SAP Cloud ALM to enable
+		monitoring.")**  
+This page explains how to connect a standalone SAP Web Dispatcher through a Host Agent to SAP Cloud ALM to enable monitoring.
 -   **[SAP Workflow Management](sap-workflow-management-d3afdbc.md "This page explains how SAP Workflow Management can be integrated with SAP Cloud ALM.")**  
 This page explains how SAP Workflow Management can be integrated with SAP Cloud ALM.
 -   **[Non-SAP Services and Systems](non-sap-services-and-systems-506cd14.md "This page explains how to connect non-SAP services and systems to SAP Cloud ALM to enable
 		monitoring.")**  
 This page explains how to connect non-SAP services and systems to SAP Cloud ALM to enable monitoring.
--   **[Web Dispatcher](web-dispatcher-4d7dff5.md "")**  
-
 

@@ -474,9 +474,11 @@ client 000: activate *Transports: Import*. You have to activate this task in all
 
 client 000: activate the following tasks:
 
--   *Transports: Import*
+-   *Transports: Import*: This allows the import of transports into this system.
 
--   *Transports: Read Landscape* This reports the STMS landscape configuration to SAP Cloud ALM. The following landscapes are supported:
+-   *Transports: Read Landscape*: This has to be active because the system is the domain controller and information of the transport landscape has to be sent to SAP Cloud ALM.
+
+    This reports the STMS landscape configuration to SAP Cloud ALM. The following landscapes are supported:
 
     -   Any kind of consistent Transport Management System \(TMS\) landscape. The last system in a track is always treated as a production system
 

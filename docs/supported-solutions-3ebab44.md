@@ -1816,6 +1816,28 @@ More under [Test Preparation](https://help.sap.com/docs/CloudALM/877c96cf971648b
 <tr>
 <td valign="top">
 
+SAP Customer Data Platform
+
+</td>
+<td valign="top">
+
+Operations
+
+</td>
+<td valign="top">
+
+Integration & Exception Monitoring
+
+</td>
+<td valign="top">
+
+More under [SAP Customer Data Platform](sap-customer-data-platform-752cac8.md).
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 Retail Intelligence
 
 </td>
@@ -3853,6 +3875,28 @@ More under [SAP Revenue Growth Management](sap-revenue-growth-management-e675e40
 <tr>
 <td valign="top">
 
+SAP Web Dispatcher
+
+</td>
+<td valign="top">
+
+Operations
+
+</td>
+<td valign="top">
+
+Health Monitoring
+
+</td>
+<td valign="top">
+
+More under [SAP Web Dispatcher](sap-web-dispatcher-4d7dff5.md).
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 SAP Document Management service
 
 </td>
@@ -4419,6 +4463,28 @@ Health Monitoring
 <td valign="top">
 
 More under [SAP Integration Suite \(Event Mesh\)](sap-integration-suite-event-mesh-567a2f8.md).
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP Automation Pilot
+
+</td>
+<td valign="top">
+
+Operations
+
+</td>
+<td valign="top">
+
+Job & Automation Monitoring
+
+</td>
+<td valign="top">
+
+More under [SAP Automation Pilot](sap-automation-pilot-60f0977.md).
 
 </td>
 </tr>
